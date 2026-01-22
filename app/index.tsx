@@ -1,6 +1,8 @@
 import { Image, StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 import { images } from '../assets'
+import { Link } from 'expo-router'
+
 
 
 const Home = () => {
@@ -15,6 +17,7 @@ const Home = () => {
             <View style={{ flexDirection: 'column', backgroundColor: '#eee' }}>
                 <Image source={images.favicon}/>
             </View>
+            <Link href='/about'>About page</Link>
         </View>
     )
 }
